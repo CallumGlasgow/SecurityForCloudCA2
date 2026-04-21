@@ -1,0 +1,59 @@
+keycloak  | Updating the configuration and installing your custom providers, if any. Please wait.
+keycloak  | 2026-04-20 22:09:34,673 WARN  [org.key.qua.run.cli.Picocli] (main) The following used options or option values are DEPRECATED and will be removed in a future release:
+keycloak  | 	- proxy: Use proxy-headers.
+keycloak  | Consult the Release Notes for details.
+keycloak  | 2026-04-20 22:10:03,991 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index org.springframework.core.io.DefaultResourceLoader: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,039 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index org.springframework.core.io.ResourceLoader: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,080 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index org.apache.tools.ant.Task: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,307 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index org.springframework.core.io.Resource: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,366 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index jakarta.jms.Connection: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,382 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index jakarta.jms.XAConnection: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,414 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index jakarta.jms.XASession: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,420 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index jakarta.jms.XAConnectionFactory: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,493 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index org.apache.activemq.artemis.core.journal.RecordInfo: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,494 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index org.apache.activemq.artemis.core.journal.Journal: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:04,497 WARN  [io.qua.dep.ind.IndexWrapper] (build-49) Failed to index io.mashona.logwriting.ArrayStore: Class does not exist in ClassLoader QuarkusClassLoader:Deployment Class Loader: PROD for keycloak@130a0f66
+keycloak  | 2026-04-20 22:10:36,743 INFO  [io.qua.dep.QuarkusAugmentor] (main) Quarkus augmentation completed in 53154ms
+keycloak  | 2026-04-20 22:10:39,080 WARN  [org.keycloak.quarkus.runtime.cli.Picocli] (main) The following used options or option values are DEPRECATED and will be removed in a future release:
+keycloak  | 	- proxy: Use proxy-headers.
+keycloak  | Consult the Release Notes for details.
+keycloak  | 2026-04-20 22:10:42,169 INFO  [org.keycloak.quarkus.runtime.hostname.DefaultHostnameProvider] (main) Hostname settings: Base URL: <unset>, Hostname: <request>, Strict HTTPS: false, Path: <request>, Strict BackChannel: false, Admin URL: <unset>, Admin: <request>, Port: -1, Proxied: true
+keycloak  | 2026-04-20 22:10:47,559 WARN  [io.quarkus.agroal.runtime.DataSources] (JPA Startup Thread) Datasource <default> enables XA but transaction recovery is not enabled. Please enable transaction recovery by setting quarkus.transaction-manager.enable-recovery=true, otherwise data may be lost if the application is terminated abruptly
+keycloak  | 2026-04-20 22:10:54,132 WARN  [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator] (JPA Startup Thread) HHH000342: Could not obtain connection to query metadata: java.lang.NullPointerException: Cannot invoke "org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(java.sql.SQLException, String)" because the return value of "org.hibernate.resource.transaction.backend.jta.internal.JtaIsolationDelegate.sqlExceptionHelper()" is null
+keycloak  | 	at org.hibernate.resource.transaction.backend.jta.internal.JtaIsolationDelegate.doTheWork(JtaIsolationDelegate.java:186)
+keycloak  | 	at org.hibernate.resource.transaction.backend.jta.internal.JtaIsolationDelegate.lambda$delegateWork$1(JtaIsolationDelegate.java:75)
+keycloak  | 	at org.hibernate.resource.transaction.backend.jta.internal.JtaIsolationDelegate.doInSuspendedTransaction(JtaIsolationDelegate.java:107)
+keycloak  | 	at org.hibernate.resource.transaction.backend.jta.internal.JtaIsolationDelegate.delegateWork(JtaIsolationDelegate.java:72)
+keycloak  | 	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:276)
+keycloak  | 	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:107)
+keycloak  | 	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:68)
+keycloak  | 	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+keycloak  | 	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+keycloak  | 	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+keycloak  | 	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+keycloak  | 	at org.hibernate.engine.jdbc.internal.JdbcServicesImpl.configure(JdbcServicesImpl.java:52)
+keycloak  | 	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.configureService(StandardServiceRegistryImpl.java:136)
+keycloak  | 	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:247)
+keycloak  | 	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+keycloak  | 	at org.hibernate.boot.internal.SessionFactoryOptionsBuilder.<init>(SessionFactoryOptionsBuilder.java:276)
+keycloak  | 	at io.quarkus.hibernate.orm.runtime.recording.PrevalidatedQuarkusMetadata.buildSessionFactoryOptionsBuilder(PrevalidatedQuarkusMetadata.java:70)
+keycloak  | 	at io.quarkus.hibernate.orm.runtime.boot.FastBootEntityManagerFactoryBuilder.build(FastBootEntityManagerFactoryBuilder.java:84)
+keycloak  | 	at io.quarkus.hibernate.orm.runtime.FastBootHibernatePersistenceProvider.createEntityManagerFactory(FastBootHibernatePersistenceProvider.java:72)
+keycloak  | 	at jakarta.persistence.Persistence.createEntityManagerFactory(Persistence.java:80)
+keycloak  | 	at jakarta.persistence.Persistence.createEntityManagerFactory(Persistence.java:55)
+keycloak  | 	at io.quarkus.hibernate.orm.runtime.JPAConfig$LazyPersistenceUnit.get(JPAConfig.java:157)
+keycloak  | 	at io.quarkus.hibernate.orm.runtime.JPAConfig$1.run(JPAConfig.java:64)
+keycloak  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+keycloak  | 
+keycloak  | 2026-04-20 22:10:55,158 WARN  [org.infinispan.CONFIG] (keycloak-cache-init) ISPN000569: Unable to persist Infinispan internal caches as no global state enabled
+keycloak  | 2026-04-20 22:10:55,687 INFO  [org.infinispan.CONTAINER] (keycloak-cache-init) ISPN000556: Starting user marshaller 'org.infinispan.jboss.marshalling.core.JBossUserMarshaller'
+keycloak  | 2026-04-20 22:10:58,526 WARN  [io.quarkus.vertx.http.runtime.VertxHttpRecorder] (main) The X-Forwarded-* and Forwarded headers will be considered when determining the proxy address. This configuration can cause a security issue as clients can forge requests and send a forwarded header that is not overwritten by the proxy. Please consider use one of these headers just to forward the proxy address in requests.
+keycloak  | 2026-04-20 22:10:58,548 INFO  [org.keycloak.broker.provider.AbstractIdentityProviderMapper] (main) Registering class org.keycloak.broker.provider.mappersync.ConfigSyncEventListener
+keycloak  | 2026-04-20 22:10:58,605 INFO  [org.keycloak.connections.infinispan.DefaultInfinispanConnectionProviderFactory] (main) Node name: node_481162, Site name: null
+keycloak  | 2026-04-20 22:11:02,474 INFO  [io.quarkus] (main) Keycloak 24.0.5 on JVM (powered by Quarkus 3.8.4) started in 25.099s. Listening on: http://0.0.0.0:8080
+keycloak  | 2026-04-20 22:11:02,475 INFO  [io.quarkus] (main) Profile dev activated. 
+keycloak  | 2026-04-20 22:11:02,476 INFO  [io.quarkus] (main) Installed features: [agroal, cdi, hibernate-orm, jdbc-postgresql, keycloak, logging-gelf, narayana-jta, reactive-routes, resteasy-reactive, resteasy-reactive-jackson, smallrye-context-propagation, vertx]
+keycloak  | 2026-04-20 22:11:02,488 WARN  [org.keycloak.quarkus.runtime.KeycloakMain] (main) Running the server in development mode. DO NOT use this configuration in production.
+keycloak  | 2026-04-21 10:10:02,777 WARN  [org.hibernate.engine.jdbc.spi.SqlExceptionHelper] (executor-thread-42) SQL Error: 0, SQLState: 23505
+keycloak  | 2026-04-21 10:10:02,841 ERROR [org.hibernate.engine.jdbc.spi.SqlExceptionHelper] (executor-thread-42) ERROR: duplicate key value violates unique constraint "constraint_3c"
+keycloak  |   Detail: Key (client_id, name)=(43005903-296d-4d0f-8380-db8ee286c572, display.on.consent.screen) already exists.

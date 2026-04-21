@@ -1,0 +1,15 @@
+
+dozzle (gobinary)
+=================
+Total: 2 (UNKNOWN: 0, LOW: 0, MEDIUM: 1, HIGH: 1, CRITICAL: 0)
+
+┌──────────────────────────┬────────────────┬──────────┬────────┬──────────────────────┬───────────────┬─────────────────────────────────────────────────────┐
+│         Library          │ Vulnerability  │ Severity │ Status │  Installed Version   │ Fixed Version │                        Title                        │
+├──────────────────────────┼────────────────┼──────────┼────────┼──────────────────────┼───────────────┼─────────────────────────────────────────────────────┤
+│ github.com/docker/docker │ CVE-2026-34040 │ HIGH     │ fixed  │ v28.5.2+incompatible │ 29.3.1        │ Moby: Moby: Authorization bypass vulnerability      │
+│                          │                │          │        │                      │               │ https://avd.aquasec.com/nvd/cve-2026-34040          │
+│                          ├────────────────┼──────────┤        │                      │               ├─────────────────────────────────────────────────────┤
+│                          │ CVE-2026-33997 │ MEDIUM   │        │                      │               │ moby: docker: github.com/moby/moby: Moby: Privilege │
+│                          │                │          │        │                      │               │ validation bypass during plugin installation        │
+│                          │                │          │        │                      │               │ https://avd.aquasec.com/nvd/cve-2026-33997          │
+└──────────────────────────┴────────────────┴──────────┴────────┴──────────────────────┴───────────────┴─────────────────────────────────────────────────────┘

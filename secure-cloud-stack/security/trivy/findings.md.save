@@ -1,0 +1,56 @@
+# postgres
+
+## 
+postgres:15-alpine (alpine 3.23.4)
+==================================
+Total: 0 (UNKNOWN: 0, LOW: 0, MEDIUM: 0, HIGH: 0, CRITICAL: 0)
+
+
+usr/local/bin/gosu (gobinary)
+=============================
+Total: 25 (UNKNOWN: 1, LOW: 1, MEDIUM: 15, HIGH: 7, CRITICAL: 1)
+CVE-2025-68121 │ CRITICAL │ fixed  │ 1.24.6            │ 1.24.13, 1.25.7, 1.26.0-rc.3 │ crypto/tls: crypto/tls: Incorrect certificate validation during TLS session resumtion https://avd.aquasec.com/nvd/cve-2025-68121 
+
+# 
+Traefik
+##
+traefik:v2.11 (alpine 3.23.4)
+=============================
+Total: 0 (UNKNOWN: 0, LOW: 0, MEDIUM: 0, HIGH: 0, CRITICAL: 0)
+
+
+usr/local/bin/traefik (gobinary)
+================================
+Total: 11 (UNKNOWN: 1, LOW: 0, MEDIUM: 5, HIGH: 5, CRITICAL: 0)
+
+
+#
+Grafana
+
+##
+grafana/grafana:latest (alpine 3.23.3)
+======================================
+Total: 20 (UNKNOWN: 0, LOW: 4, MEDIUM: 11, HIGH: 5, CRITICAL: 0)
+
+usr/share/grafana/bin/grafana (gobinary)
+========================================
+Total: 13 (UNKNOWN: 0, LOW: 0, MEDIUM: 11, HIGH: 2, CRITICAL: 0)
+
+
+usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64 (gobinary)
+================================================================================================================
+Total: 13 (UNKNOWN: 1, LOW: 2, MEDIUM: 4, HIGH: 6, CRITICAL: 0)
+
+
+# Findings/conclusion
+
+the scan identified 82 vunarabilites with only 1 critical across the scans. 
+The Triviy scanned a total of 82 vunarablities across the container image scans incliding 1 critical in a depencency used by Postgres
+Most vunerabiliest are high or medium severity and in a large container is common. but the risk is reduced by design of system.
+Postgres container isnt exposted externally on internet and accessible through only internal networks
+Traefik controls external access to services and isolates from direct acess
+
+Even though there is vunerabilities in some images they are not exploitable due to isolation and segmentations that limit exposure
+
+overall system reduces risk throuh layers of security even with vunerabilities
+
